@@ -12,6 +12,15 @@ Complete setup guide for building and running goal-driven agents with the Aden A
 > **Note for Windows Users:**  
 > Running the setup script on native Windows shells (PowerShell / Git Bash) may sometimes fail due to Python App Execution Aliases.  
 > It is **strongly recommended to use WSL (Windows Subsystem for Linux)** for a smoother setup experience.
+>
+> **If using native Windows:**
+> 1. Disable Python App Execution Aliases: Settings → Apps → App Execution Aliases → Turn off Python aliases
+> 2. Ensure Python and Git are in your PATH:
+>    - Open Command Prompt and run: `python --version` and `git --version`
+>    - If not found, add Python and Git installation directories to your PATH environment variable
+>    - Example Python path: `C:\Users\YourName\AppData\Local\Programs\Python\Python311`
+>    - Example Git path: `C:\Program Files\Git\cmd`
+> 3. Use PowerShell or Git Bash with administrator privileges for the setup script
 
 This will:
 
